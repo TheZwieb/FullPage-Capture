@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  background: #f7f8fa;
+  color: #172033;
+  font: 14px system-ui, sans-serif;
+}
+
+main {
+  box-sizing: border-box;
+  width: 350px;
+  padding: 16px;
+}
+
+h1 {
+  margin: 0 0 14px;
+  font-size: 19px;
+}
+
+small {
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  border: 0;
+  border-radius: 8px;
+  background: #176fd3;
+  color: white;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+button:disabled {
+  opacity: 0.55;
+}
+
+.secondary {
+  margin-top: 8px;
+  background: #e2e8f0;
+  color: #172033;
+}
+
+.stage {
+  margin: 12px 0;
+}
+
+progress {
+  display: block;
+  width: 100%;
+  margin-top: 7px;
+}
+
+.debug-toggle {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 10px;
+  color: #475569;
+}
+
+.debug-toggle input {
+  margin: 0;
+}
+
+#debugPanel {
+  margin-top: 10px;
+}
+
+details {
+  padding: 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  background: white;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: 650;
+}
+
+pre {
+  height: 190px;
+  margin: 8px 0 0;
+  overflow: auto;
+  color: #334155;
+  font: 12px Consolas, monospace;
+  white-space: pre-wrap;
+  word-break: break-word;
+}

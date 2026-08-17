@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="popup.css">
+    <title>FullPage Capture</title>
+  </head>
+  <body>
+    <main>
+      <h1>FullPage Capture <small>v1.3.0</small></h1>
+      <button id="capture">Capture full page</button>
+
+      <div class="stage">
+        <strong id="status">Ready</strong>
+        <progress id="progress" max="100" value="0"></progress>
+      </div>
+
+      <label class="debug-toggle">
+        <input id="debugEnabled" type="checkbox">
+        Show diagnostic log
+      </label>
+
+      <section id="debugPanel" hidden>
+        <details open>
+          <summary>Diagnostic log</summary>
+          <pre id="log">Waiting to start.</pre>
+        </details>
+        <button class="secondary" id="copy">Copy log</button>
+      </section>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

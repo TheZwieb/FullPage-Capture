@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="result.css">
+    <title>FullPage Capture Result</title>
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>FullPage Capture Result</h1>
+        <p id="meta"></p>
+      </div>
+      <div class="actions">
+        <label>
+          JPEG quality
+          <input id="quality" type="range" min="60" max="100" value="92">
+          <span id="qualityValue">92</span>
+        </label>
+        <button id="png">Export PNG</button>
+        <button id="jpeg">Export JPEG</button>
+        <button id="pdf">Export PDF</button>
+      </div>
+    </header>
+    <aside>
+      Tip: right-click the preview and choose <strong>Save image as...</strong>.
+      PDF export uses letter-size pages.
+    </aside>
+    <main>
+      <img id="preview" alt="Full-page screenshot preview">
+    </main>
+    <script src="result.js"></script>
+  </body>
+</html>

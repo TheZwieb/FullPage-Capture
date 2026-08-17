@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "FullPage Capture",
+  "version": "1.3.0",
+  "description": "Captures a complete scrolling webpage and exports PNG, JPEG, or PDF.",
+  "minimum_chrome_version": "109",
+  "permissions": ["activeTab", "scripting", "offscreen"],
+  "action": {
+    "default_title": "FullPage Capture",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "service-worker.js",
+    "type": "module"
+  }
+}
