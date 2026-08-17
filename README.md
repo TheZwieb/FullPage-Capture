@@ -6,7 +6,7 @@ A local-only Chrome extension that captures an entire scrolling webpage and expo
 **Requires:** Google Chrome 109 or later  
 **Manifest:** V3
 
-This project is not published in, affiliated with, or endorsed by the Chrome Web Store or Google.
+This project is not published in, affiliated with, or endorsed by the Chrome Web Store or Google (at this point in time).
 
 ## Features
 
@@ -38,10 +38,10 @@ This extension is installed manually through Chrome Developer Mode.
 3. In Chrome, open `chrome://extensions`.
 4. Enable **Developer mode** in the upper-right corner.
 5. Select **Load unpacked**.
-6. Choose the extracted folder containing `manifest.json`.
+6. Choose the unzipped `fullpage-capture-extension-v1.3.0` folder you just extracted.
 7. Pin **FullPage Capture** from the Chrome Extensions menu if desired.
 
-Chrome's unpacked-extension workflow requires selecting the folder that contains the extension manifest, not the ZIP file itself.
+Chrome's unpacked-extension workflow requires selecting the internal folder that contains the extension manifest, not the ZIP file itself.
 
 ## Usage
 
@@ -54,17 +54,17 @@ Chrome's unpacked-extension workflow requires selecting the folder that contains
 ## Limitations
 
 - Chrome restricts capture of certain internal and protected pages, including `chrome://` pages and the Chrome Web Store.
-- Very tall pages can exceed Chrome canvas limits. If that happens, reduce browser zoom or capture a smaller page.
+- Very tall pages can sometimes exceed Chrome canvas limits. If that happens, try reducing your browser zoom or capture a smaller page.
 - Websites with animated, lazy-loaded, canvas-rendered, cross-origin, virtualized, or highly dynamic content may not capture perfectly.
 - Fixed and sticky elements are temporarily hidden during capture to avoid duplication. The extension restores them afterward.
 - Closed shadow roots cannot be inspected by extensions, so a floating element inside one may still repeat.
-- This project is distributed as an unpacked extension and is not installed or updated through the Chrome Web Store.
+- This project is distributed as an unpacked extension and is not currently installed or updated through the Chrome Web Store (maybe soon).
 
 ## Permissions
 
-- `activeTab`: Lets the extension interact with the currently active tab after you invoke it.
+- `activeTab`: Allows the extension interact with the currently active tab after you activate it.
 - `scripting`: Lets the extension inject the page helper used to scroll and prepare the page for capture.
-- `offscreen`: Lets the extension stitch screenshot frames and generate export files locally.
+- `offscreen`: Gives the extension what it needs to stitch screenshot frames and generate export files locally.
 
 ## Development
 
@@ -81,7 +81,7 @@ The source deliberately uses plain HTML, CSS, and JavaScript with no build step 
 
 ## Release notes
 
-### v1.3.0
+### v1.3.0 (First build for the public)
 
 - Added deep traversal of open shadow DOM trees for sites built with web components
 - Added a second fixed and sticky element scan after each scroll
@@ -89,7 +89,7 @@ The source deliberately uses plain HTML, CSS, and JavaScript with no build step 
 - Added comments and human-readable formatting throughout the source files
 - Updated project documentation for a GitHub release
 
-### v1.2.1
+### v1.2.1 (Internal build)
 
 - Added PNG, JPEG, and multi-page PDF export
 - Added an optional diagnostic log
@@ -98,6 +98,8 @@ The source deliberately uses plain HTML, CSS, and JavaScript with no build step 
 - Opened results in a dedicated tab
 - Re-scanned for fixed and sticky elements after scrolling
 - Handled dynamically recreated headers more reliably
+
+(*We all miss GoFullPage dearly, and this will have to get the job done for now*)
 
 ## License
 
